@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <link rel="stylesheet"
+     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>student Form</title>
+</head>
+<body>
+    <div class="container">
+
+        <div class="bg-info text-white text-center p-3 mb-4">
+                <h2 class="font-weight-bold mb-0">
+                Student Management
+                </h2>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4">
+            
+                <form id="stdForm">
+                    <div class="form-group">
+                        <label for="fname">First Name</label>
+                        <input type="text" class="form-control" id="fname">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lname">Last Name</label>
+                        <input type="text" class="form-control" id="lname">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="text" class="form-control" id="age">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="text" class="form-control" id="email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact">Contact</label>
+                        <input type="text" class="form-control" id="contact">
+                    </div>
+
+
+                    <button type="submit" id="submitbtn" class="btn btn-lg btn-info btn-block mt-3">Add Student</button>
+                    <button type="button" id="updatestdBtn" class="btn btn-lg btn-warning btn-block mt-3 d-none">Update Student</button>
+                </form>
+            </div>
+
+            <div class="col-md-8">
+                <table class="table table-bordered" id="student">
+                    <thead>
+                        <tr>
+                            <th>sr.no</th>
+                            <th>Fname</th>
+                            <th>Lname</th>
+                            <th>Age</th>
+                            <th>Email</th>
+                            <th>Contact</th>
+                            <th>Edit</th>
+                            <th>Delete</th>
+                        </tr>
+                    </thead>
+                    <tbody id="Student"></tbody>
+                </table>
+            </div>
+
+
+        </div>
+    </div>
+    
+</body>
+<script src="./assets/js/app.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</html>
+
